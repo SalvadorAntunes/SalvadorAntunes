@@ -56,7 +56,7 @@ AI-powered web application designed to support people experiencing anxiety while
 
 **Built with:**
 
-* JavaScript
+* TypeScript
 * ElevenLabs API
 * Cursor
 * Vercel
@@ -64,6 +64,21 @@ AI-powered web application designed to support people experiencing anxiety while
 🏆 **SKYHACK Finalist — Top 10 teams**
 
 🔗 [Repository](https://github.com/beatrizcmguerreiro/SoftLanding) · [Live Demo](https://soft-landing-jv1ih6rxo-beatrizcmguerreiro.vercel.app/)
+
+### The *-Files — JunctionX Lisbon 2026
+
+Developed with a team during a 36-hour hackathon at Instituto Superior Técnico – Taguspark, tackling the NOS challenge.
+
+Our solution focused on anonymising Portuguese medical reports while preserving their original structure and meaning. We combined AI-assisted detection with Python-based text masking and built a web demo to showcase the end-to-end process.
+
+**Built with:**
+
+* Python
+* Google Gemini API
+* PyMuPDF
+* Lovable
+
+🔗 [Repository](https://github.com/SalvadorAntunes/nos-gen-ai-hackathon) · [Live Demo](https://nfcjunction.lovable.app)
 
 ### Student Manager App
 
