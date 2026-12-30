@@ -1,114 +1,32 @@
-# Hi there, I'm Salvador 👋
+### Hi, I'm Salvador 👋
 
-🎓 Final-Year Computer Science and Engineering student at **NOVA School of Science and Technology, Portugal**.
+I like taking an idea and turning it into something that actually works, lately mostly with **LLMs** and **backend APIs**.
 
-I'm interested in **software engineering, AI, and web development**, and I enjoy building practical projects to explore new technologies and turn ideas into working applications.
+Final-year BSc Computer Science and Engineering @ **NOVA SST** (Artificial Intelligence 18/20, top grade in the class) · ex-**NTT DATA** summer intern · Computer science tutor
 
-## 🚀 About Me
+🌐 [salvadornlantunes.com](https://salvadornlantunes.com) · 💼 [LinkedIn](https://www.linkedin.com/in/salvadornlantunes/)
 
-* 🎓 BSc in Computer Science and Engineering at NOVA SST
-* 💻 Interested in Software Engineering, AI, Backend & Web Development
-* 🏢 Completed a Summer Internship at **NTT DATA Portugal** in Enterprise Optimization
-* 🏆 **SKYHACK Finalist (Top 10)** with *SoftLanding*, an AI-powered healthcare application
-* 🌱 Currently developing my skills in Java, C#, SQL, JavaScript, and AI technologies
-* 🤝 Open to internships, collaborative projects, and learning opportunities
-* 📍 Lisbon, Portugal
+---
 
-## 🛠️ Technologies & Tools
+#### Selected work
 
-### Programming Languages
+| Project | What it is | Result |
+|---|---|---|
+| [**The \*-Files**](https://github.com/SalvadorAntunes/nos-gen-ai-hackathon/tree/main/submission) | Anonymises Portuguese medical reports. Gemini agents find the sensitive data and plain Python masks it, so the rest of the text stays untouched. Team of three; I built the synthetic data generator used to score it. [Demo](https://nfcjunction.lovable.app) | JunctionX Lisbon 2026, NOS challenge · 0.982 F1 on synthetic reports |
+| [**SoftLanding**](https://github.com/beatrizcmguerreiro/SoftLanding) | A calm web app for the wait between a medical test and its results. You say or type a worry and it guides you through a short grounding exercise. Team of three; I worked on the ElevenLabs voice features. [Demo](https://soft-landing-jv1ih6rxo-beatrizcmguerreiro.vercel.app/) | 🏆 Top 10 finalist, SKYHACK by LX Launch |
+| [**Product Discovery Agent**](https://radarit-ainnovation.lovable.app) | Turns unstructured IT support feedback into three product concepts, each traceable to the comments behind it. | Hackathon AInnovation, Caixa Geral de Depósitos × NTT DATA · live demo |
+| [**Simple Social Media API**](https://github.com/SalvadorAntunes/Simple-Social-Media-API) | REST API with users, posts, threaded comments and likes, in C#, ASP.NET Core and EF Core on SQL Server. | Deletes a whole reply tree and its likes in one transaction · full API reference |
+| [**Student Manager App**](https://github.com/SalvadorAntunes/Student-Manager-App) | Java command-line app for teachers to manage students, subjects and grades. | Runs on custom hash tables and AVL trees |
 
-* Java
-* C
-* C#
-* JavaScript
-* SQL
-* Python
-* OCaml
-* Prolog
-* Assembly
+#### Experience
 
-### Technologies & Frameworks
+At NTT DATA Portugal I researched how generative AI can speed up Appian development, using MCP servers and AI agents. I also wrote the documentation on AI-assisted development that helped new people on the Enterprise Optimization team get started faster.
 
-* .NET
-* REST APIs
-* LINQ
-* WebGL
-* HTML
-* XML
+#### Stack
 
-### AI & Development Tools
+**AI:** Google Gemini API · ElevenLabs API · MCP · Cursor · GitHub Copilot · Lovable  
+**Backend:** C# · .NET · EF Core · SQL Server · REST APIs · Postman  
+**Languages:** Java · Python · C · SQL · JavaScript · TypeScript · OCaml · Prolog  
+**Tools:** Git · Azure · Vercel · Appian · Oracle APEX
 
-* ElevenLabs API
-* GitHub Copilot
-* Cursor
-* Vercel
-* Git & GitHub
-* Postman
-* Azure
-* Appian
-
-## 📌 Featured Projects
-
-### SoftLanding — SKYHACK Finalist
-
-AI-powered web application designed to support people experiencing anxiety while awaiting medical test results.
-
-**Built with:**
-
-* TypeScript
-* ElevenLabs API
-* Cursor
-* Vercel
-
-🏆 **SKYHACK Finalist — Top 10 teams**
-
-🔗 [Repository](https://github.com/beatrizcmguerreiro/SoftLanding) · [Live Demo](https://soft-landing-jv1ih6rxo-beatrizcmguerreiro.vercel.app/)
-
-### The *-Files — JunctionX Lisbon 2026
-
-Developed with a team during a 36-hour hackathon at Instituto Superior Técnico – Taguspark, tackling the NOS challenge.
-
-Our solution focused on anonymising Portuguese medical reports while preserving their original structure and meaning. We combined AI-assisted detection with Python-based text masking and built a web demo to showcase the end-to-end process.
-
-**Built with:**
-
-* Python
-* Google Gemini API
-* PyMuPDF
-* Lovable
-
-🔗 [Repository](https://github.com/SalvadorAntunes/nos-gen-ai-hackathon) · [Live Demo](https://nfcjunction.lovable.app)
-
-### Student Manager App
-
-A Java command-line application designed to help teachers manage students, subjects, and grades.
-
-**Key features:**
-
-* Object-Oriented Design
-* Custom Data Structures
-* Sorting and Filtering
-* Serialization
-* Custom Exceptions
-* Interfaces and Abstract Classes
-
-🔗 [Repository](https://github.com/SalvadorAntunes/Student-Manager-App)
-
-## 🎓 Certifications
-
-* [Google AI Essentials](https://www.credly.com/badges/c9b85ed4-5a7e-40a7-b54f-6108fac54eef/public_url)
-* [Career Essentials in Generative AI — Microsoft & LinkedIn](https://www.linkedin.com/learning/certificates/c88a4005c4e2d7a7b81165ea8343f370a46b09a5a9ec32a91beae1333af32900/)
-
-## 📈 Current Goals
-
-* Build more full-stack and backend projects
-* Strengthen software engineering skills
-* Explore AI and machine learning applications
-* Gain more experience through internships and collaborative projects
-* Contribute to open-source projects
-
-## 📫 Connect With Me
-
-* LinkedIn: [linkedin.com/in/salvadornlantunes](https://www.linkedin.com/in/salvadornlantunes/)
-* Email: [salvadorantunes06@gmail.com](mailto:salvadorantunes06@gmail.com)
+📫 Open to internships and collaborative projects: salvadorantunes06@gmail.com
